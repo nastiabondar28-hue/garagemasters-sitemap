@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Главная страница -->
+  <url>
+    <loc>https://garagemasters.framer.website/</loc>
+    <lastmod>2025-09-19</lastmod>
+  </url>
+
+  <!-- Страницы меню / стандартные -->
+  <url>
+    <loc>https://garagemasters.framer.website/o-nas</loc>
+    <lastmod>2025-09-19</lastmod>
+  </url>
+  <url>
+    <loc>https://garagemasters.framer.website/uslugi</loc>
+    <lastmod>2025-09-19</lastmod>
+  </url>
+  <url>
+    <loc>https://garagemasters.framer.website/opinie</loc>
+    <lastmod>2025-09-19</lastmod>
+  </url>
+
+  <!-- CMS-страницы (работы / Zobacz więcej) -->
+  <url>
+    <loc>https://garagemasters.framer.website/works/polerowanie-lakieru-od-600-zł</loc>
+    <lastmod>2025-09-19</lastmod>
+  </url>
+  <url>
+    <loc>https://garagemasters.framer.website/works/polerowanie-i-renowacja-reflektorów-od-300-zł</loc>
+    <lastmod>2025-09-19</lastmod>
+  </url>
+  <url>
+    <loc>https://garagemasters.framer.website/works/powłoki-ochronne-od-200-zł</loc>
+    <lastmod>2025-09-19</lastmod>
+  </url>
+  <url>
+    <loc>https://garagemasters.framer.website/works/detailing-wnętrza-od-300-zł</loc>
+    <lastmod>2025-09-19</lastmod>
+  </url>
+
+  <!-- Ссылка на украинскую версию -->
+  <url>
+    <loc>https://garagemasters.framer.website/ua</loc>
+    <lastmod>2025-09-19</lastmod>
+  </url>
+
+</urlset>
